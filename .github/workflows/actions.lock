@@ -7,7 +7,7 @@ workflows:
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'raviqqe/cargo-cache@v1.0.4'
-        - 'streetsidesoftware/cspell-action@v9.2.0'
+        - 'streetsidesoftware/cspell-action@v9.3.0'
 dependencies:
     'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
         ref: 'v5.0.5'
@@ -26,8 +26,8 @@ dependencies:
         repo_id: 743024449
         uses:
             - 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae'
-    'streetsidesoftware/cspell-action@v9.2.0':
-        ref: 'v9.2.0'
-        commit: 'sha1-ce1816e4ce36532956ac6e983737392774b6e169'
+    'streetsidesoftware/cspell-action@v9.3.0':
+        ref: 'v9.3.0'
+        commit: 'sha1-6775881c37fa4d293f36b318316d59d03c839b39'
         owner_id: 50543896
         repo_id: 243818802
